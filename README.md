@@ -1,0 +1,3 @@
+# Retail-Perfomance-Analysis
+This project was completed as part of an Analytics and AI Prompt Engineering assignment. The objective is to design an effective AI prompt using the RCTTCE framework and use that prompt to generate a stakeholder brief for a retail company's CEO.
+Using data from 30 stores, including sales, customer transactions, store performance, and loyalty programme activity, the project generates key business questions and a stakeholder brief to support decision-making. The aim is to identify potential causes of decline in performance and check opportunities for business improvement through data-driven insights.
